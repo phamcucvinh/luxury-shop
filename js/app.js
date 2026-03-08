@@ -2,7 +2,7 @@ import { renderHeader, initHeader } from './components/header.js';
 import { renderFooter } from './components/footer.js';
 import { renderHome } from './pages/home.js';
 import { renderBrands } from './pages/brands.js';
-import { renderShop } from './pages/shop.js';
+import { renderShop, initShop } from './pages/shop.js';
 import { renderProduct } from './pages/product.js';
 
 const routes = {
@@ -31,6 +31,7 @@ async function router() {
 
   const content = await render(params, path);
   app.innerHTML = content;
+  if (routeKey === 'shop') initShop();
   app.classList.remove('fade-out');
   app.classList.add('fade-in');
 
