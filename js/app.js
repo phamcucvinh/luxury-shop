@@ -1,4 +1,4 @@
-import { renderHeader } from './components/header.js';
+import { renderHeader, initHeader } from './components/header.js';
 import { renderFooter } from './components/footer.js';
 import { renderHome } from './pages/home.js';
 import { renderBrands } from './pages/brands.js';
@@ -40,6 +40,7 @@ async function router() {
 
 function init() {
   document.getElementById('site-header').innerHTML = renderHeader();
+  initHeader();
   document.getElementById('site-footer').innerHTML = renderFooter();
 
   window.addEventListener('hashchange', router);
