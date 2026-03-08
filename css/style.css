@@ -436,3 +436,101 @@ button {
     padding: 40px 24px;
   }
 }
+
+/* ─── Page Header ─── */
+.page-header {
+  text-align: center;
+  padding: 60px 40px;
+}
+
+.page-header__title {
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 400;
+  letter-spacing: 6px;
+  margin-bottom: 12px;
+}
+
+.page-header__subtitle {
+  font-size: 14px;
+  color: var(--gray);
+}
+
+/* ─── Brands Grid ─── */
+.brands-grid {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 40px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+}
+
+.brand-card {
+  display: block;
+}
+
+.brand-card__img {
+  position: relative;
+  aspect-ratio: 3 / 2;
+  background: var(--light-bg);
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.brand-card__placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 24px;
+  letter-spacing: 4px;
+  color: var(--gray);
+}
+
+.brand-card__overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity var(--transition);
+}
+
+.brand-card__overlay span {
+  color: var(--white);
+  font-size: 13px;
+  letter-spacing: 3px;
+}
+
+.brand-card:hover .brand-card__overlay {
+  opacity: 1;
+}
+
+.brand-card__name {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: 3px;
+  margin-bottom: 4px;
+}
+
+.brand-card__desc {
+  font-size: 13px;
+  color: var(--gray);
+}
+
+@media (max-width: 768px) {
+  .brands-grid {
+    grid-template-columns: 1fr;
+    padding: 0 24px;
+  }
+
+  .page-header {
+    padding: 40px 24px;
+  }
+}
