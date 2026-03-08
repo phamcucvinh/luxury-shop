@@ -19,6 +19,22 @@ function getRoute() {
   return { path: path || '', params };
 }
 
+function initScrollAnimations() {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.product-card, .brand-card, .cta-banner, .section-title').forEach(el => {
+    el.classList.add('animate-on-scroll');
+    observer.observe(el);
+  });
+}
+
 async function router() {
   const { path, params } = getRoute();
   const routeKey = path.split('/')[0];
@@ -32,6 +48,7 @@ async function router() {
   const content = await render(params, path);
   app.innerHTML = content;
   if (routeKey === 'shop') initShop();
+  initScrollAnimations();
   app.classList.remove('fade-out');
   app.classList.add('fade-in');
 
