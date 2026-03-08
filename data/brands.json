@@ -1,0 +1,32 @@
+[
+  {
+    "id": "gucci",
+    "name": "GUCCI",
+    "description": "이탈리아 럭셔리 하우스, 1921",
+    "image": "images/brands/gucci.jpg"
+  },
+  {
+    "id": "prada",
+    "name": "PRADA",
+    "description": "밀라노 기반 럭셔리 패션 하우스, 1913",
+    "image": "images/brands/prada.jpg"
+  },
+  {
+    "id": "celine",
+    "name": "CELINE",
+    "description": "파리지앵 미니멀리즘, 1945",
+    "image": "images/brands/celine.jpg"
+  },
+  {
+    "id": "bottega",
+    "name": "BOTTEGA VENETA",
+    "description": "이탈리안 장인정신, 인트레치아토, 1966",
+    "image": "images/brands/bottega.jpg"
+  },
+  {
+    "id": "loewe",
+    "name": "LOEWE",
+    "description": "스페인 가죽 장인의 하우스, 1846",
+    "image": "images/brands/loewe.jpg"
+  }
+]

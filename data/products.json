@@ -1,0 +1,62 @@
+[
+  {
+    "id": "gucci-marmont-bag",
+    "brand": "gucci",
+    "name": "GG 마몽 숄더백",
+    "category": "bag",
+    "price": 2350000,
+    "images": ["images/products/gucci-marmont-1.jpg"],
+    "description": "GG 마몽 라인의 시그니처 숄더백. 더블 G 하드웨어와 쉐브론 퀼팅 가죽으로 메종의 아이코닉한 디자인을 담았습니다.",
+    "isNew": true
+  },
+  {
+    "id": "prada-re-edition",
+    "brand": "prada",
+    "name": "리에디션 2005 나일론 숄더백",
+    "category": "bag",
+    "price": 1890000,
+    "images": ["images/products/prada-re-edition-1.jpg"],
+    "description": "프라다의 아카이브에서 영감받은 리에디션 숄더백. 리사이클 나일론 소재로 지속가능성과 럭셔리를 결합했습니다.",
+    "isNew": true
+  },
+  {
+    "id": "celine-triomphe-wallet",
+    "brand": "celine",
+    "name": "트리옹프 콤팩트 지갑",
+    "category": "wallet",
+    "price": 750000,
+    "images": ["images/products/celine-triomphe-1.jpg"],
+    "description": "트리옹프 클래스프가 돋보이는 콤팩트 지갑. 시니 카프스킨 소재로 세련된 일상을 완성합니다.",
+    "isNew": false
+  },
+  {
+    "id": "bottega-cassette-bag",
+    "brand": "bottega",
+    "name": "카세트 크로스바디백",
+    "category": "bag",
+    "price": 3100000,
+    "images": ["images/products/bottega-cassette-1.jpg"],
+    "description": "보테가 베네타의 시그니처 인트레치아토 위빙이 돋보이는 카세트백. 부드러운 나파 가죽의 장인정신이 담겨 있습니다.",
+    "isNew": true
+  },
+  {
+    "id": "loewe-puzzle-bag",
+    "brand": "loewe",
+    "name": "퍼즐 스몰 백",
+    "category": "bag",
+    "price": 3650000,
+    "images": ["images/products/loewe-puzzle-1.jpg"],
+    "description": "기하학적 패턴이 특징인 퍼즐백. 여러 가지 방법으로 착용할 수 있는 다목적 디자인입니다.",
+    "isNew": false
+  },
+  {
+    "id": "gucci-horsebit-loafer",
+    "brand": "gucci",
+    "name": "홀스빗 레더 로퍼",
+    "category": "accessory",
+    "price": 1280000,
+    "images": ["images/products/gucci-horsebit-1.jpg"],
+    "description": "구찌 아카이브에서 탄생한 아이코닉 홀스빗 로퍼. 클래식한 디자인과 이탈리안 크래프트맨십의 결합입니다.",
+    "isNew": false
+  }
+]

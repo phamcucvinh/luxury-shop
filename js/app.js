@@ -1,0 +1,49 @@
+import { renderHeader } from './components/header.js';
+import { renderFooter } from './components/footer.js';
+import { renderHome } from './pages/home.js';
+import { renderBrands } from './pages/brands.js';
+import { renderShop } from './pages/shop.js';
+import { renderProduct } from './pages/product.js';
+
+const routes = {
+  '': renderHome,
+  'brands': renderBrands,
+  'shop': renderShop,
+  'product': renderProduct,
+};
+
+function getRoute() {
+  const hash = window.location.hash.slice(1);
+  const [path, query] = hash.split('?');
+  const params = new URLSearchParams(query || '');
+  return { path: path || '', params };
+}
+
+async function router() {
+  const { path, params } = getRoute();
+  const routeKey = path.split('/')[0];
+  const render = routes[routeKey] || renderHome;
+
+  const app = document.getElementById('app');
+  app.classList.add('fade-out');
+
+  await new Promise(r => setTimeout(r, 150));
+
+  const content = await render(params, path);
+  app.innerHTML = content;
+  app.classList.remove('fade-out');
+  app.classList.add('fade-in');
+
+  setTimeout(() => app.classList.remove('fade-in'), 300);
+  window.scrollTo(0, 0);
+}
+
+function init() {
+  document.getElementById('site-header').innerHTML = renderHeader();
+  document.getElementById('site-footer').innerHTML = renderFooter();
+
+  window.addEventListener('hashchange', router);
+  router();
+}
+
+document.addEventListener('DOMContentLoaded', init);
